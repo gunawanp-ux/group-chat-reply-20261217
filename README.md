@@ -13,3 +13,5 @@ python3 main.py
 ```
 
 Writes the entry to `/output/entry.txt` and prints it.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26).
